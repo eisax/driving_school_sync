@@ -1,0 +1,860 @@
+2026-05-19 09:29:28,259 - sync_service - INFO - Running single sync pass...
+2026-05-19 09:29:28,259 - sync_service - INFO - ============================================================
+2026-05-19 09:29:28,259 - sync_service - INFO - SYNC CYCLE #1 - 2026-05-19 09:29:28
+2026-05-19 09:29:28,260 - sync_service - INFO - ============================================================
+2026-05-19 09:29:28,260 - sync_service - INFO - 
+--- Syncing STUDENT ---
+2026-05-19 09:29:28,260 - sync_service - ERROR - Failed to sync student: Object of type datetime is not JSON serializable
+2026-05-19 09:29:28,261 - sync_service - INFO - 
+--- Syncing EXAM ---
+2026-05-19 09:29:28,261 - sync_service - ERROR - Failed to sync exam: Object of type datetime is not JSON serializable
+2026-05-19 09:29:28,261 - sync_service - INFO - 
+--- Syncing QUESTION ---
+2026-05-19 09:29:28,262 - sync_service - ERROR - Failed to sync question: Object of type datetime is not JSON serializable
+2026-05-19 09:29:28,262 - sync_service - INFO - 
+--- Syncing ATTEMPT ---
+2026-05-19 09:29:28,262 - sync_service - ERROR - Failed to sync attempt: Object of type datetime is not JSON serializable
+2026-05-19 09:29:28,262 - sync_service - INFO - 
+============================================================
+2026-05-19 09:29:28,262 - sync_service - INFO - SYNC SUMMARY
+2026-05-19 09:29:28,262 - sync_service - INFO - ============================================================
+2026-05-19 09:29:28,263 - sync_service - INFO -   student: ERROR - Object of type datetime is not JSON serializable
+2026-05-19 09:29:28,263 - sync_service - INFO -   exam: ERROR - Object of type datetime is not JSON serializable
+2026-05-19 09:29:28,263 - sync_service - INFO -   question: ERROR - Object of type datetime is not JSON serializable
+2026-05-19 09:29:28,263 - sync_service - INFO -   attempt: ERROR - Object of type datetime is not JSON serializable
+2026-05-19 09:29:28,263 - sync_service - INFO - ============================================================
+2026-05-19 09:29:28,263 - sync_service - INFO - Sync completed. Exiting.
+2026-05-19 09:49:21,976 - sync_service - INFO - Running single sync pass...
+2026-05-19 09:49:21,976 - sync_service - INFO - ============================================================
+2026-05-19 09:49:21,976 - sync_service - INFO - SYNC CYCLE #1 - 2026-05-19 09:49:21
+2026-05-19 09:49:21,976 - sync_service - INFO - ============================================================
+2026-05-19 09:49:21,976 - sync_service - INFO - 
+--- Syncing STUDENT ---
+2026-05-19 09:49:22,276 - sync_service - INFO - 
+--- Syncing EXAM ---
+2026-05-19 09:49:22,335 - sync_service - INFO - 
+--- Syncing QUESTION ---
+2026-05-19 09:49:22,431 - sync_service - INFO - 
+--- Syncing ATTEMPT ---
+2026-05-19 09:49:22,474 - sync_service - INFO - 
+============================================================
+2026-05-19 09:49:22,474 - sync_service - INFO - SYNC SUMMARY
+2026-05-19 09:49:22,474 - sync_service - INFO - ============================================================
+2026-05-19 09:49:22,474 - sync_service - INFO -   students: 0/0 synced
+2026-05-19 09:49:22,475 - sync_service - INFO -   exams: 0/0 synced
+2026-05-19 09:49:22,475 - sync_service - INFO -   questions: 0/0 synced
+2026-05-19 09:49:22,475 - sync_service - INFO -   attempts: 0/0 synced
+2026-05-19 09:49:22,475 - sync_service - INFO - ============================================================
+2026-05-19 09:49:22,475 - sync_service - INFO - Sync completed. Exiting.
+2026-05-19 09:51:29,519 - sync_service - INFO - Running single sync pass...
+2026-05-19 09:51:29,520 - sync_service - INFO - ============================================================
+2026-05-19 09:51:29,520 - sync_service - INFO - SYNC CYCLE #1 - 2026-05-19 09:51:29
+2026-05-19 09:51:29,520 - sync_service - INFO - ============================================================
+2026-05-19 09:51:29,520 - sync_service - INFO - 
+--- Syncing STUDENT ---
+2026-05-19 09:51:31,540 - sync_service - INFO - 
+--- Syncing EXAM ---
+2026-05-19 09:51:32,288 - sync_service - INFO - 
+--- Syncing QUESTION ---
+2026-05-19 09:51:32,317 - sync_service - INFO - 
+--- Syncing ATTEMPT ---
+2026-05-19 09:51:32,347 - sync_service - INFO - 
+============================================================
+2026-05-19 09:51:32,349 - sync_service - INFO - SYNC SUMMARY
+2026-05-19 09:51:32,349 - sync_service - INFO - ============================================================
+2026-05-19 09:51:32,350 - sync_service - INFO -   students: 20/20 synced
+2026-05-19 09:51:32,350 - sync_service - INFO -   exams: 12/12 synced
+2026-05-19 09:51:32,350 - sync_service - INFO -   questions: 0/20 synced
+2026-05-19 09:51:32,350 - sync_service - INFO -   attempts: 0/20 synced
+2026-05-19 09:51:32,350 - sync_service - INFO - ============================================================
+2026-05-19 09:51:32,350 - sync_service - INFO - Sync completed. Exiting.
+2026-05-19 09:54:04,844 - sync_service - INFO - Running single sync pass...
+2026-05-19 09:54:04,845 - sync_service - INFO - ============================================================
+2026-05-19 09:54:04,845 - sync_service - INFO - SYNC CYCLE #1 - 2026-05-19 09:54:04
+2026-05-19 09:54:04,845 - sync_service - INFO - ============================================================
+2026-05-19 09:54:04,845 - sync_service - INFO - 
+--- Syncing STUDENT ---
+2026-05-19 09:54:05,561 - sync_service - INFO - 
+--- Syncing EXAM ---
+2026-05-19 09:54:06,688 - sync_service - INFO - 
+--- Syncing QUESTION ---
+2026-05-19 09:54:06,716 - sync_service - INFO - 
+--- Syncing ATTEMPT ---
+2026-05-19 09:54:06,740 - sync_service - INFO - 
+============================================================
+2026-05-19 09:54:06,741 - sync_service - INFO - SYNC SUMMARY
+2026-05-19 09:54:06,741 - sync_service - INFO - ============================================================
+2026-05-19 09:54:06,741 - sync_service - INFO -   students: 20/20 synced
+2026-05-19 09:54:06,741 - sync_service - INFO -   exams: 12/12 synced
+2026-05-19 09:54:06,741 - sync_service - INFO -   questions: 0/0 synced
+2026-05-19 09:54:06,741 - sync_service - INFO -   attempts: 0/20 synced
+2026-05-19 09:54:06,741 - sync_service - INFO - ============================================================
+2026-05-19 09:54:06,741 - sync_service - INFO - Sync completed. Exiting.
+2026-05-19 09:54:39,016 - sync_service - INFO - Running single sync pass...
+2026-05-19 09:54:39,017 - sync_service - INFO - ============================================================
+2026-05-19 09:54:39,017 - sync_service - INFO - SYNC CYCLE #1 - 2026-05-19 09:54:39
+2026-05-19 09:54:39,017 - sync_service - INFO - ============================================================
+2026-05-19 09:54:39,017 - sync_service - INFO - 
+--- Syncing STUDENT ---
+2026-05-19 09:54:39,567 - sync_service - INFO - 
+--- Syncing EXAM ---
+2026-05-19 09:54:40,344 - sync_service - INFO - 
+--- Syncing QUESTION ---
+2026-05-19 09:54:40,371 - sync_service - INFO - 
+--- Syncing ATTEMPT ---
+2026-05-19 09:54:40,393 - sync_service - INFO - 
+============================================================
+2026-05-19 09:54:40,393 - sync_service - INFO - SYNC SUMMARY
+2026-05-19 09:54:40,393 - sync_service - INFO - ============================================================
+2026-05-19 09:54:40,393 - sync_service - INFO -   students: 20/20 synced
+2026-05-19 09:54:40,394 - sync_service - INFO -   exams: 12/12 synced
+2026-05-19 09:54:40,394 - sync_service - INFO -   questions: 0/20 synced
+2026-05-19 09:54:40,394 - sync_service - INFO -   attempts: 0/20 synced
+2026-05-19 09:54:40,394 - sync_service - INFO - ============================================================
+2026-05-19 09:54:40,394 - sync_service - INFO - Sync completed. Exiting.
+2026-05-19 09:57:18,378 - sync_service - INFO - Running single sync pass...
+2026-05-19 09:57:18,379 - sync_service - INFO - ============================================================
+2026-05-19 09:57:18,379 - sync_service - INFO - SYNC CYCLE #1 - 2026-05-19 09:57:18
+2026-05-19 09:57:18,379 - sync_service - INFO - ============================================================
+2026-05-19 09:57:18,379 - sync_service - INFO - 
+--- Syncing STUDENT ---
+2026-05-19 09:57:19,493 - sync_service - INFO - 
+--- Syncing EXAM ---
+2026-05-19 09:57:20,366 - sync_service - INFO - 
+--- Syncing QUESTION ---
+2026-05-19 09:57:20,390 - sync_service - INFO - 
+--- Syncing ATTEMPT ---
+2026-05-19 09:57:20,409 - sync_service - INFO - 
+============================================================
+2026-05-19 09:57:20,410 - sync_service - INFO - SYNC SUMMARY
+2026-05-19 09:57:20,410 - sync_service - INFO - ============================================================
+2026-05-19 09:57:20,410 - sync_service - INFO -   students: 20/20 synced
+2026-05-19 09:57:20,410 - sync_service - INFO -   exams: 12/12 synced
+2026-05-19 09:57:20,410 - sync_service - INFO -   questions: Completed
+2026-05-19 09:57:20,410 - sync_service - INFO -   attempts: 0/20 synced
+2026-05-19 09:57:20,410 - sync_service - INFO - ============================================================
+2026-05-19 09:57:20,410 - sync_service - INFO - Sync completed. Exiting.
+2026-05-19 09:59:08,214 - sync_service - INFO - Running single sync pass...
+2026-05-19 09:59:08,215 - sync_service - INFO - ============================================================
+2026-05-19 09:59:08,215 - sync_service - INFO - SYNC CYCLE #1 - 2026-05-19 09:59:08
+2026-05-19 09:59:08,215 - sync_service - INFO - ============================================================
+2026-05-19 09:59:08,216 - sync_service - INFO - 
+--- Syncing STUDENT ---
+2026-05-19 09:59:09,156 - sync_service - INFO - 
+--- Syncing EXAM ---
+2026-05-19 09:59:10,339 - sync_service - INFO - 
+--- Syncing QUESTION ---
+2026-05-19 09:59:10,374 - sync_service - INFO - 
+--- Syncing ATTEMPT ---
+2026-05-19 09:59:10,375 - sync_service - ERROR - Failed to sync attempt: 'SyncEngine' object has no attribute 'sync_exam_attempts'
+2026-05-19 09:59:10,375 - sync_service - INFO - 
+============================================================
+2026-05-19 09:59:10,375 - sync_service - INFO - SYNC SUMMARY
+2026-05-19 09:59:10,375 - sync_service - INFO - ============================================================
+2026-05-19 09:59:10,375 - sync_service - INFO -   students: 20/20 synced
+2026-05-19 09:59:10,375 - sync_service - INFO -   exams: 12/12 synced
+2026-05-19 09:59:10,375 - sync_service - INFO -   questions: 0/0 synced
+2026-05-19 09:59:10,375 - sync_service - INFO -   attempt: ERROR - 'SyncEngine' object has no attribute 'sync_exam_attempts'
+2026-05-19 09:59:10,375 - sync_service - INFO - ============================================================
+2026-05-19 09:59:10,376 - sync_service - INFO - Sync completed. Exiting.
+2026-05-19 10:06:28,523 - sync_service - INFO - Running single sync pass...
+2026-05-19 10:06:28,525 - sync_service - INFO - ============================================================
+2026-05-19 10:06:28,525 - sync_service - INFO - SYNC CYCLE #1 - 2026-05-19 10:06:28
+2026-05-19 10:06:28,525 - sync_service - INFO - ============================================================
+2026-05-19 10:06:28,525 - sync_service - INFO - 
+--- Syncing STUDENT ---
+2026-05-19 10:06:29,125 - sync_service - INFO - 
+--- Syncing EXAM ---
+2026-05-19 10:06:29,998 - sync_service - INFO - 
+--- Syncing QUESTION ---
+2026-05-19 10:06:30,023 - sync_service - INFO - 
+--- Syncing ATTEMPT ---
+2026-05-19 10:06:30,023 - sync_service - ERROR - Failed to sync attempt: 'SyncEngine' object has no attribute 'sync_exam_attempts'
+2026-05-19 10:06:30,023 - sync_service - INFO - 
+============================================================
+2026-05-19 10:06:30,024 - sync_service - INFO - SYNC SUMMARY
+2026-05-19 10:06:30,024 - sync_service - INFO - ============================================================
+2026-05-19 10:06:30,024 - sync_service - INFO -   students: 20/20 synced
+2026-05-19 10:06:30,024 - sync_service - INFO -   exams: 12/12 synced
+2026-05-19 10:06:30,024 - sync_service - INFO -   questions: 0/0 synced
+2026-05-19 10:06:30,024 - sync_service - INFO -   attempt: ERROR - 'SyncEngine' object has no attribute 'sync_exam_attempts'
+2026-05-19 10:06:30,024 - sync_service - INFO - ============================================================
+2026-05-19 10:06:30,024 - sync_service - INFO - Sync completed. Exiting.
+2026-05-19 10:07:47,694 - sync_service - INFO - Running single sync pass...
+2026-05-19 10:07:47,695 - sync_service - INFO - ============================================================
+2026-05-19 10:07:47,695 - sync_service - INFO - SYNC CYCLE #1 - 2026-05-19 10:07:47
+2026-05-19 10:07:47,695 - sync_service - INFO - ============================================================
+2026-05-19 10:07:47,695 - sync_service - INFO - 
+--- Syncing STUDENT ---
+2026-05-19 10:07:48,331 - sync_service - INFO - 
+--- Syncing EXAM ---
+2026-05-19 10:07:49,180 - sync_service - INFO - 
+--- Syncing QUESTION ---
+2026-05-19 10:07:49,199 - sync_service - INFO - 
+--- Syncing ATTEMPT ---
+2026-05-19 10:07:49,199 - sync_service - ERROR - Failed to sync attempt: 'SyncEngine' object has no attribute 'erp_client'
+2026-05-19 10:07:49,199 - sync_service - INFO - 
+============================================================
+2026-05-19 10:07:49,199 - sync_service - INFO - SYNC SUMMARY
+2026-05-19 10:07:49,199 - sync_service - INFO - ============================================================
+2026-05-19 10:07:49,199 - sync_service - INFO -   students: 20/20 synced
+2026-05-19 10:07:49,199 - sync_service - INFO -   exams: 12/12 synced
+2026-05-19 10:07:49,200 - sync_service - INFO -   questions: 0/0 synced
+2026-05-19 10:07:49,200 - sync_service - INFO -   attempt: ERROR - 'SyncEngine' object has no attribute 'erp_client'
+2026-05-19 10:07:49,200 - sync_service - INFO - ============================================================
+2026-05-19 10:07:49,200 - sync_service - INFO - Sync completed. Exiting.
+2026-05-19 10:45:42,233 - sync_service - INFO - Running single sync pass...
+2026-05-19 10:45:42,234 - sync_service - INFO - ============================================================
+2026-05-19 10:45:42,234 - sync_service - INFO - SYNC CYCLE #1 - 2026-05-19 10:45:42
+2026-05-19 10:45:42,234 - sync_service - INFO - ============================================================
+2026-05-19 10:45:42,234 - sync_service - INFO - 
+--- Syncing STUDENT ---
+2026-05-19 10:45:42,859 - sync_service - INFO - 
+--- Syncing EXAM ---
+2026-05-19 10:45:43,644 - sync_service - INFO - 
+--- Syncing QUESTION ---
+2026-05-19 10:45:43,679 - sync_service - INFO - 
+--- Syncing ATTEMPT ---
+2026-05-19 10:45:43,679 - sync_service - ERROR - Failed to sync attempt: 'SyncEngine' object has no attribute 'erp_client'
+2026-05-19 10:45:43,679 - sync_service - INFO - 
+============================================================
+2026-05-19 10:45:43,679 - sync_service - INFO - SYNC SUMMARY
+2026-05-19 10:45:43,679 - sync_service - INFO - ============================================================
+2026-05-19 10:45:43,680 - sync_service - INFO -   students: 20/20 synced
+2026-05-19 10:45:43,680 - sync_service - INFO -   exams: 12/12 synced
+2026-05-19 10:45:43,680 - sync_service - INFO -   questions: 0/0 synced
+2026-05-19 10:45:43,680 - sync_service - INFO -   attempt: ERROR - 'SyncEngine' object has no attribute 'erp_client'
+2026-05-19 10:45:43,680 - sync_service - INFO - ============================================================
+2026-05-19 10:45:43,680 - sync_service - INFO - Sync completed. Exiting.
+2026-05-19 10:47:30,368 - sync_service - INFO - Running single sync pass...
+2026-05-19 10:47:30,368 - sync_service - INFO - ============================================================
+2026-05-19 10:47:30,368 - sync_service - INFO - SYNC CYCLE #1 - 2026-05-19 10:47:30
+2026-05-19 10:47:30,368 - sync_service - INFO - ============================================================
+2026-05-19 10:47:30,369 - sync_service - INFO - 
+--- Syncing STUDENT ---
+2026-05-19 10:47:30,954 - sync_service - INFO - 
+--- Syncing EXAM ---
+2026-05-19 10:47:31,668 - sync_service - INFO - 
+--- Syncing QUESTION ---
+2026-05-19 10:47:31,691 - sync_service - INFO - 
+--- Syncing ATTEMPT ---
+2026-05-19 10:47:31,718 - sync_service - INFO - 
+============================================================
+2026-05-19 10:47:31,718 - sync_service - INFO - SYNC SUMMARY
+2026-05-19 10:47:31,718 - sync_service - INFO - ============================================================
+2026-05-19 10:47:31,718 - sync_service - INFO -   students: 20/20 synced
+2026-05-19 10:47:31,718 - sync_service - INFO -   exams: 12/12 synced
+2026-05-19 10:47:31,718 - sync_service - INFO -   questions: 0/0 synced
+2026-05-19 10:47:31,718 - sync_service - INFO -   attempts: 0/20 synced
+2026-05-19 10:47:31,725 - sync_service - INFO - ============================================================
+2026-05-19 10:47:31,725 - sync_service - INFO - Sync completed. Exiting.
+2026-05-19 10:49:13,839 - sync_service - INFO - Running single sync pass...
+2026-05-19 10:49:13,840 - sync_service - INFO - ============================================================
+2026-05-19 10:49:13,840 - sync_service - INFO - SYNC CYCLE #1 - 2026-05-19 10:49:13
+2026-05-19 10:49:13,840 - sync_service - INFO - ============================================================
+2026-05-19 10:49:13,840 - sync_service - INFO - 
+--- Syncing STUDENT ---
+2026-05-19 10:49:14,392 - sync_service - INFO - 
+--- Syncing EXAM ---
+2026-05-19 10:49:15,108 - sync_service - INFO - 
+--- Syncing QUESTION ---
+2026-05-19 10:49:15,126 - sync_service - INFO - 
+--- Syncing ATTEMPT ---
+2026-05-19 10:49:15,143 - sync_service - INFO - 
+============================================================
+2026-05-19 10:49:15,143 - sync_service - INFO - SYNC SUMMARY
+2026-05-19 10:49:15,143 - sync_service - INFO - ============================================================
+2026-05-19 10:49:15,143 - sync_service - INFO -   students: 20/20 synced
+2026-05-19 10:49:15,143 - sync_service - INFO -   exams: 12/12 synced
+2026-05-19 10:49:15,143 - sync_service - INFO -   questions: 0/0 synced
+2026-05-19 10:49:15,143 - sync_service - INFO -   attempts: 0/20 synced
+2026-05-19 10:49:15,143 - sync_service - INFO - ============================================================
+2026-05-19 10:49:15,143 - sync_service - INFO - Sync completed. Exiting.
+2026-05-19 10:49:51,950 - sync_service - INFO - Running single sync pass...
+2026-05-19 10:49:51,951 - sync_service - INFO - ============================================================
+2026-05-19 10:49:51,951 - sync_service - INFO - SYNC CYCLE #1 - 2026-05-19 10:49:51
+2026-05-19 10:49:51,951 - sync_service - INFO - ============================================================
+2026-05-19 10:49:51,951 - sync_service - INFO - 
+--- Syncing STUDENT ---
+2026-05-19 10:49:51,951 - sync_service - ERROR - Failed to sync student: 'SyncEngine' object has no attribute 'sync_all_students'
+2026-05-19 10:49:51,951 - sync_service - INFO - 
+--- Syncing EXAM ---
+2026-05-19 10:49:51,952 - sync_service - ERROR - Failed to sync exam: 'SyncEngine' object has no attribute 'sync_all_exams'
+2026-05-19 10:49:51,952 - sync_service - INFO - 
+--- Syncing QUESTION ---
+2026-05-19 10:49:51,952 - sync_service - ERROR - Failed to sync question: 'SyncEngine' object has no attribute 'sync_all_questions'
+2026-05-19 10:49:51,952 - sync_service - INFO - 
+--- Syncing ATTEMPT ---
+2026-05-19 10:49:51,993 - sync_service - INFO - 
+============================================================
+2026-05-19 10:49:51,993 - sync_service - INFO - SYNC SUMMARY
+2026-05-19 10:49:51,993 - sync_service - INFO - ============================================================
+2026-05-19 10:49:51,993 - sync_service - INFO -   student: ERROR - 'SyncEngine' object has no attribute 'sync_all_students'
+2026-05-19 10:49:51,993 - sync_service - INFO -   exam: ERROR - 'SyncEngine' object has no attribute 'sync_all_exams'
+2026-05-19 10:49:51,993 - sync_service - INFO -   question: ERROR - 'SyncEngine' object has no attribute 'sync_all_questions'
+2026-05-19 10:49:51,993 - sync_service - INFO -   attempts: 0/20 synced
+2026-05-19 10:49:51,993 - sync_service - INFO - ============================================================
+2026-05-19 10:49:51,994 - sync_service - INFO - Sync completed. Exiting.
+2026-05-19 10:51:02,822 - sync_service - INFO - Running single sync pass...
+2026-05-19 10:51:02,829 - sync_service - INFO - ============================================================
+2026-05-19 10:51:02,830 - sync_service - INFO - SYNC CYCLE #1 - 2026-05-19 10:51:02
+2026-05-19 10:51:02,830 - sync_service - INFO - ============================================================
+2026-05-19 10:51:02,830 - sync_service - INFO - 
+--- Syncing STUDENT ---
+2026-05-19 10:51:03,358 - sync_service - INFO - 
+--- Syncing EXAM ---
+2026-05-19 10:51:04,061 - sync_service - INFO - 
+--- Syncing QUESTION ---
+2026-05-19 10:51:04,079 - sync_service - INFO - 
+--- Syncing ATTEMPT ---
+2026-05-19 10:51:04,097 - sync_service - INFO - 
+============================================================
+2026-05-19 10:51:04,097 - sync_service - INFO - SYNC SUMMARY
+2026-05-19 10:51:04,097 - sync_service - INFO - ============================================================
+2026-05-19 10:51:04,098 - sync_service - INFO -   students: 20/20 synced
+2026-05-19 10:51:04,098 - sync_service - INFO -   exams: 12/12 synced
+2026-05-19 10:51:04,098 - sync_service - INFO -   questions: 0/20 synced
+2026-05-19 10:51:04,098 - sync_service - INFO -   attempts: 0/20 synced
+2026-05-19 10:51:04,098 - sync_service - INFO - ============================================================
+2026-05-19 10:51:04,098 - sync_service - INFO - Sync completed. Exiting.
+2026-05-19 10:51:46,784 - sync_service - INFO - Running single sync pass...
+2026-05-19 10:51:46,784 - sync_service - INFO - ============================================================
+2026-05-19 10:51:46,784 - sync_service - INFO - SYNC CYCLE #1 - 2026-05-19 10:51:46
+2026-05-19 10:51:46,785 - sync_service - INFO - ============================================================
+2026-05-19 10:51:46,785 - sync_service - INFO - 
+--- Syncing STUDENT ---
+2026-05-19 10:51:47,131 - sync_service - INFO - 
+--- Syncing EXAM ---
+2026-05-19 10:51:47,995 - sync_service - INFO - 
+--- Syncing QUESTION ---
+2026-05-19 10:51:48,032 - sync_service - INFO - 
+--- Syncing ATTEMPT ---
+2026-05-19 10:51:48,061 - sync_service - INFO - 
+============================================================
+2026-05-19 10:51:48,062 - sync_service - INFO - SYNC SUMMARY
+2026-05-19 10:51:48,062 - sync_service - INFO - ============================================================
+2026-05-19 10:51:48,062 - sync_service - INFO -   students: 20/20 synced
+2026-05-19 10:51:48,062 - sync_service - INFO -   exams: 12/12 synced
+2026-05-19 10:51:48,062 - sync_service - INFO -   questions: 0/20 synced
+2026-05-19 10:51:48,063 - sync_service - INFO -   attempts: 0/20 synced
+2026-05-19 10:51:48,063 - sync_service - INFO - ============================================================
+2026-05-19 10:51:48,063 - sync_service - INFO - Sync completed. Exiting.
+2026-05-19 11:00:33,696 - sync_service - INFO - Running single sync pass...
+2026-05-19 11:00:33,697 - sync_service - INFO - ============================================================
+2026-05-19 11:00:33,697 - sync_service - INFO - SYNC CYCLE #1 - 2026-05-19 11:00:33
+2026-05-19 11:00:33,697 - sync_service - INFO - ============================================================
+2026-05-19 11:00:33,697 - sync_service - INFO - 
+--- Syncing STUDENT ---
+2026-05-19 11:00:34,236 - sync_service - INFO - 
+--- Syncing EXAM ---
+2026-05-19 11:00:35,042 - sync_service - INFO - 
+--- Syncing QUESTION ---
+2026-05-19 11:00:35,060 - sync_service - INFO - 
+--- Syncing ATTEMPT ---
+2026-05-19 11:00:35,081 - sync_service - INFO - 
+============================================================
+2026-05-19 11:00:35,081 - sync_service - INFO - SYNC SUMMARY
+2026-05-19 11:00:35,081 - sync_service - INFO - ============================================================
+2026-05-19 11:00:35,081 - sync_service - INFO -   students: 20/20 synced
+2026-05-19 11:00:35,081 - sync_service - INFO -   exams: 12/12 synced
+2026-05-19 11:00:35,082 - sync_service - INFO -   questions: 0/20 synced
+2026-05-19 11:00:35,082 - sync_service - INFO -   attempts: 0/20 synced
+2026-05-19 11:00:35,082 - sync_service - INFO - ============================================================
+2026-05-19 11:00:35,082 - sync_service - INFO - Sync completed. Exiting.
+2026-05-19 11:04:17,903 - sync_service - INFO - Running single sync pass...
+2026-05-19 11:04:17,904 - sync_service - INFO - ============================================================
+2026-05-19 11:04:17,904 - sync_service - INFO - SYNC CYCLE #1 - 2026-05-19 11:04:17
+2026-05-19 11:04:17,904 - sync_service - INFO - ============================================================
+2026-05-19 11:04:17,904 - sync_service - INFO - 
+--- Syncing STUDENT ---
+2026-05-19 11:04:18,386 - sync_service - INFO - 
+--- Syncing EXAM ---
+2026-05-19 11:04:19,151 - sync_service - INFO - 
+--- Syncing QUESTION ---
+2026-05-19 11:04:19,168 - sync_service - INFO - 
+--- Syncing ATTEMPT ---
+2026-05-19 11:04:19,933 - sync_service - INFO - 
+============================================================
+2026-05-19 11:04:19,933 - sync_service - INFO - SYNC SUMMARY
+2026-05-19 11:04:19,934 - sync_service - INFO - ============================================================
+2026-05-19 11:04:19,934 - sync_service - INFO -   students: Completed
+2026-05-19 11:04:19,934 - sync_service - INFO -   exams: Completed
+2026-05-19 11:04:19,934 - sync_service - INFO -   questions: Completed
+2026-05-19 11:04:19,934 - sync_service - INFO -   attempts: Completed
+2026-05-19 11:04:19,934 - sync_service - INFO - ============================================================
+2026-05-19 11:04:19,934 - sync_service - INFO - Sync completed. Exiting.
+2026-05-19 11:06:25,928 - sync_service - INFO - Running single sync pass...
+2026-05-19 11:06:25,928 - sync_service - INFO - ============================================================
+2026-05-19 11:06:25,928 - sync_service - INFO - SYNC CYCLE #1 - 2026-05-19 11:06:25
+2026-05-19 11:06:25,928 - sync_service - INFO - ============================================================
+2026-05-19 11:06:25,929 - sync_service - INFO - 
+--- Syncing STUDENT ---
+2026-05-19 11:06:26,338 - sync_service - INFO - 
+--- Syncing EXAM ---
+2026-05-19 11:06:27,051 - sync_service - INFO - 
+--- Syncing QUESTION ---
+2026-05-19 11:06:27,074 - sync_service - INFO - 
+--- Syncing ATTEMPT ---
+2026-05-19 11:06:27,097 - sync_service - INFO - 
+============================================================
+2026-05-19 11:06:27,097 - sync_service - INFO - SYNC SUMMARY
+2026-05-19 11:06:27,097 - sync_service - INFO - ============================================================
+2026-05-19 11:06:27,097 - sync_service - INFO -   students: Completed
+2026-05-19 11:06:27,098 - sync_service - INFO -   exams: Completed
+2026-05-19 11:06:27,098 - sync_service - INFO -   questions: Completed
+2026-05-19 11:06:27,098 - sync_service - INFO -   attempts: Completed
+2026-05-19 11:06:27,098 - sync_service - INFO - ============================================================
+2026-05-19 11:06:27,098 - sync_service - INFO - Sync completed. Exiting.
+2026-05-19 11:07:17,327 - sync_service - INFO - Running single sync pass...
+2026-05-19 11:07:17,327 - sync_service - INFO - ============================================================
+2026-05-19 11:07:17,328 - sync_service - INFO - SYNC CYCLE #1 - 2026-05-19 11:07:17
+2026-05-19 11:07:17,328 - sync_service - INFO - ============================================================
+2026-05-19 11:07:17,328 - sync_service - INFO - 
+--- Syncing STUDENT ---
+2026-05-19 11:07:17,328 - sync_service - ERROR - Failed to sync student: 'SyncEngine' object has no attribute 'sync_all_students'
+2026-05-19 11:07:17,328 - sync_service - INFO - 
+--- Syncing EXAM ---
+2026-05-19 11:07:17,328 - sync_service - ERROR - Failed to sync exam: 'SyncEngine' object has no attribute 'sync_all_exams'
+2026-05-19 11:07:17,328 - sync_service - INFO - 
+--- Syncing QUESTION ---
+2026-05-19 11:07:17,328 - sync_service - ERROR - Failed to sync question: 'SyncEngine' object has no attribute 'sync_all_questions'
+2026-05-19 11:07:17,328 - sync_service - INFO - 
+--- Syncing ATTEMPT ---
+2026-05-19 11:07:17,328 - sync_service - ERROR - Failed to sync attempt: 'SyncEngine' object has no attribute 'sync_all_attempts'
+2026-05-19 11:07:17,328 - sync_service - INFO - 
+============================================================
+2026-05-19 11:07:17,328 - sync_service - INFO - SYNC SUMMARY
+2026-05-19 11:07:17,329 - sync_service - INFO - ============================================================
+2026-05-19 11:07:17,329 - sync_service - INFO -   student: ERROR - 'SyncEngine' object has no attribute 'sync_all_students'
+2026-05-19 11:07:17,329 - sync_service - INFO -   exam: ERROR - 'SyncEngine' object has no attribute 'sync_all_exams'
+2026-05-19 11:07:17,329 - sync_service - INFO -   question: ERROR - 'SyncEngine' object has no attribute 'sync_all_questions'
+2026-05-19 11:07:17,329 - sync_service - INFO -   attempt: ERROR - 'SyncEngine' object has no attribute 'sync_all_attempts'
+2026-05-19 11:07:17,329 - sync_service - INFO - ============================================================
+2026-05-19 11:07:17,329 - sync_service - INFO - Sync completed. Exiting.
+2026-05-19 11:07:24,287 - sync_service - INFO - Running single sync pass...
+2026-05-19 11:07:24,287 - sync_service - INFO - ============================================================
+2026-05-19 11:07:24,287 - sync_service - INFO - SYNC CYCLE #1 - 2026-05-19 11:07:24
+2026-05-19 11:07:24,288 - sync_service - INFO - ============================================================
+2026-05-19 11:07:24,288 - sync_service - INFO - 
+--- Syncing STUDENT ---
+2026-05-19 11:07:24,288 - sync_service - ERROR - Failed to sync student: 'SyncEngine' object has no attribute 'sync_all_students'
+2026-05-19 11:07:24,288 - sync_service - INFO - 
+--- Syncing EXAM ---
+2026-05-19 11:07:24,288 - sync_service - ERROR - Failed to sync exam: 'SyncEngine' object has no attribute 'sync_all_exams'
+2026-05-19 11:07:24,288 - sync_service - INFO - 
+--- Syncing QUESTION ---
+2026-05-19 11:07:24,288 - sync_service - ERROR - Failed to sync question: 'SyncEngine' object has no attribute 'sync_all_questions'
+2026-05-19 11:07:24,288 - sync_service - INFO - 
+--- Syncing ATTEMPT ---
+2026-05-19 11:07:24,288 - sync_service - ERROR - Failed to sync attempt: 'SyncEngine' object has no attribute 'sync_all_attempts'
+2026-05-19 11:07:24,288 - sync_service - INFO - 
+============================================================
+2026-05-19 11:07:24,288 - sync_service - INFO - SYNC SUMMARY
+2026-05-19 11:07:24,288 - sync_service - INFO - ============================================================
+2026-05-19 11:07:24,288 - sync_service - INFO -   student: ERROR - 'SyncEngine' object has no attribute 'sync_all_students'
+2026-05-19 11:07:24,288 - sync_service - INFO -   exam: ERROR - 'SyncEngine' object has no attribute 'sync_all_exams'
+2026-05-19 11:07:24,288 - sync_service - INFO -   question: ERROR - 'SyncEngine' object has no attribute 'sync_all_questions'
+2026-05-19 11:07:24,288 - sync_service - INFO -   attempt: ERROR - 'SyncEngine' object has no attribute 'sync_all_attempts'
+2026-05-19 11:07:24,289 - sync_service - INFO - ============================================================
+2026-05-19 11:07:24,289 - sync_service - INFO - Sync completed. Exiting.
+2026-05-19 11:13:56,792 - sync_service - INFO - Running single sync pass...
+2026-05-19 11:13:56,792 - sync_service - INFO - ============================================================
+2026-05-19 11:13:56,792 - sync_service - INFO - SYNC CYCLE #1 - 2026-05-19 11:13:56
+2026-05-19 11:13:56,792 - sync_service - INFO - ============================================================
+2026-05-19 11:13:56,792 - sync_service - INFO - 
+--- Syncing STUDENT ---
+2026-05-19 11:13:58,123 - sync_service - INFO - 
+--- Syncing EXAM ---
+2026-05-19 11:13:59,353 - sync_service - INFO - 
+--- Syncing QUESTION ---
+2026-05-19 11:13:59,373 - sync_service - INFO - 
+--- Syncing ATTEMPT ---
+2026-05-19 11:13:59,397 - sync_service - INFO - 
+============================================================
+2026-05-19 11:13:59,397 - sync_service - INFO - SYNC SUMMARY
+2026-05-19 11:13:59,398 - sync_service - INFO - ============================================================
+2026-05-19 11:13:59,398 - sync_service - INFO -   students: 20/20 synced
+2026-05-19 11:13:59,398 - sync_service - INFO -   exams: 12/12 synced
+2026-05-19 11:13:59,398 - sync_service - INFO -   questions: 0/20 synced
+2026-05-19 11:13:59,398 - sync_service - INFO -   attempts: 0/20 synced
+2026-05-19 11:13:59,399 - sync_service - INFO - ============================================================
+2026-05-19 11:13:59,399 - sync_service - INFO - Sync completed. Exiting.
+2026-05-19 11:14:06,114 - sync_service - INFO - Running single sync pass...
+2026-05-19 11:14:06,114 - sync_service - INFO - ============================================================
+2026-05-19 11:14:06,114 - sync_service - INFO - SYNC CYCLE #1 - 2026-05-19 11:14:06
+2026-05-19 11:14:06,114 - sync_service - INFO - ============================================================
+2026-05-19 11:14:06,114 - sync_service - INFO - 
+--- Syncing STUDENT ---
+2026-05-19 11:14:06,690 - sync_service - INFO - 
+--- Syncing EXAM ---
+2026-05-19 11:14:07,477 - sync_service - INFO - 
+--- Syncing QUESTION ---
+2026-05-19 11:14:07,497 - sync_service - INFO - 
+--- Syncing ATTEMPT ---
+2026-05-19 11:14:07,516 - sync_service - INFO - 
+============================================================
+2026-05-19 11:14:07,517 - sync_service - INFO - SYNC SUMMARY
+2026-05-19 11:14:07,517 - sync_service - INFO - ============================================================
+2026-05-19 11:14:07,517 - sync_service - INFO -   students: 20/20 synced
+2026-05-19 11:14:07,517 - sync_service - INFO -   exams: 12/12 synced
+2026-05-19 11:14:07,517 - sync_service - INFO -   questions: 0/20 synced
+2026-05-19 11:14:07,517 - sync_service - INFO -   attempts: 0/20 synced
+2026-05-19 11:14:07,518 - sync_service - INFO - ============================================================
+2026-05-19 11:14:07,518 - sync_service - INFO - Sync completed. Exiting.
+2026-05-19 11:18:08,156 - sync_service - INFO - Running single sync pass...
+2026-05-19 11:18:08,157 - sync_service - INFO - ============================================================
+2026-05-19 11:18:08,157 - sync_service - INFO - SYNC CYCLE #1 - 2026-05-19 11:18:08
+2026-05-19 11:18:08,157 - sync_service - INFO - ============================================================
+2026-05-19 11:18:08,157 - sync_service - INFO - 
+--- Syncing STUDENT ---
+2026-05-19 11:18:08,918 - sync_service - INFO - 
+--- Syncing EXAM ---
+2026-05-19 11:18:09,801 - sync_service - INFO - 
+--- Syncing QUESTION ---
+2026-05-19 11:18:09,817 - sync_service - INFO - 
+--- Syncing ATTEMPT ---
+2026-05-19 11:18:09,834 - sync_service - INFO - 
+============================================================
+2026-05-19 11:18:09,835 - sync_service - INFO - SYNC SUMMARY
+2026-05-19 11:18:09,835 - sync_service - INFO - ============================================================
+2026-05-19 11:18:09,835 - sync_service - INFO -   students: 0/20 synced
+2026-05-19 11:18:09,835 - sync_service - INFO -   exams: 12/12 synced
+2026-05-19 11:18:09,835 - sync_service - INFO -   questions: 0/20 synced
+2026-05-19 11:18:09,835 - sync_service - INFO -   attempts: 0/20 synced
+2026-05-19 11:18:09,835 - sync_service - INFO - ============================================================
+2026-05-19 11:18:09,835 - sync_service - INFO - Sync completed. Exiting.
+2026-05-19 11:19:30,538 - sync_service - INFO - Running single sync pass...
+2026-05-19 11:19:30,539 - sync_service - INFO - ============================================================
+2026-05-19 11:19:30,539 - sync_service - INFO - SYNC CYCLE #1 - 2026-05-19 11:19:30
+2026-05-19 11:19:30,539 - sync_service - INFO - ============================================================
+2026-05-19 11:19:30,539 - sync_service - INFO - 
+--- Syncing STUDENT ---
+2026-05-19 11:19:31,139 - sync_service - INFO - 
+--- Syncing EXAM ---
+2026-05-19 11:19:32,029 - sync_service - INFO - 
+--- Syncing QUESTION ---
+2026-05-19 11:19:32,046 - sync_service - INFO - 
+--- Syncing ATTEMPT ---
+2026-05-19 11:19:32,066 - sync_service - INFO - 
+============================================================
+2026-05-19 11:19:32,067 - sync_service - INFO - SYNC SUMMARY
+2026-05-19 11:19:32,067 - sync_service - INFO - ============================================================
+2026-05-19 11:19:32,067 - sync_service - INFO -   students: 0/20 synced
+2026-05-19 11:19:32,067 - sync_service - INFO -   exams: 12/12 synced
+2026-05-19 11:19:32,067 - sync_service - INFO -   questions: 0/20 synced
+2026-05-19 11:19:32,067 - sync_service - INFO -   attempts: 0/20 synced
+2026-05-19 11:19:32,067 - sync_service - INFO - ============================================================
+2026-05-19 11:19:32,067 - sync_service - INFO - Sync completed. Exiting.
+2026-05-19 11:22:03,159 - sync_service - INFO - Running single sync pass...
+2026-05-19 11:22:03,159 - sync_service - INFO - ============================================================
+2026-05-19 11:22:03,159 - sync_service - INFO - SYNC CYCLE #1 - 2026-05-19 11:22:03
+2026-05-19 11:22:03,160 - sync_service - INFO - ============================================================
+2026-05-19 11:22:03,160 - sync_service - INFO - 
+--- Syncing STUDENT ---
+2026-05-19 11:22:03,707 - sync_service - INFO - 
+--- Syncing EXAM ---
+2026-05-19 11:22:04,711 - sync_service - INFO - 
+--- Syncing QUESTION ---
+2026-05-19 11:22:04,798 - sync_service - INFO - 
+--- Syncing ATTEMPT ---
+2026-05-19 11:22:04,831 - sync_service - INFO - 
+============================================================
+2026-05-19 11:22:04,831 - sync_service - INFO - SYNC SUMMARY
+2026-05-19 11:22:04,831 - sync_service - INFO - ============================================================
+2026-05-19 11:22:04,831 - sync_service - INFO -   students: 0/20 synced
+2026-05-19 11:22:04,831 - sync_service - INFO -   exams: 12/12 synced
+2026-05-19 11:22:04,832 - sync_service - INFO -   questions: 0/20 synced
+2026-05-19 11:22:04,832 - sync_service - INFO -   attempts: 0/20 synced
+2026-05-19 11:22:04,832 - sync_service - INFO - ============================================================
+2026-05-19 11:22:04,832 - sync_service - INFO - Sync completed. Exiting.
+2026-05-19 11:22:54,998 - sync_service - INFO - Running single sync pass...
+2026-05-19 11:22:54,999 - sync_service - INFO - ============================================================
+2026-05-19 11:22:54,999 - sync_service - INFO - SYNC CYCLE #1 - 2026-05-19 11:22:54
+2026-05-19 11:22:54,999 - sync_service - INFO - ============================================================
+2026-05-19 11:22:54,999 - sync_service - INFO - 
+--- Syncing STUDENT ---
+2026-05-19 11:22:55,990 - sync_service - INFO - 
+--- Syncing EXAM ---
+2026-05-19 11:22:56,770 - sync_service - INFO - 
+--- Syncing QUESTION ---
+2026-05-19 11:22:56,787 - sync_service - INFO - 
+--- Syncing ATTEMPT ---
+2026-05-19 11:22:56,803 - sync_service - INFO - 
+============================================================
+2026-05-19 11:22:56,803 - sync_service - INFO - SYNC SUMMARY
+2026-05-19 11:22:56,803 - sync_service - INFO - ============================================================
+2026-05-19 11:22:56,803 - sync_service - INFO -   students: 0/20 synced
+2026-05-19 11:22:56,803 - sync_service - INFO -   exams: 12/12 synced
+2026-05-19 11:22:56,803 - sync_service - INFO -   questions: 0/20 synced
+2026-05-19 11:22:56,803 - sync_service - INFO -   attempts: 0/20 synced
+2026-05-19 11:22:56,803 - sync_service - INFO - ============================================================
+2026-05-19 11:22:56,803 - sync_service - INFO - Sync completed. Exiting.
+2026-05-19 11:26:00,773 - sync_service - INFO - Running single sync pass...
+2026-05-19 11:26:00,773 - sync_service - INFO - ============================================================
+2026-05-19 11:26:00,773 - sync_service - INFO - SYNC CYCLE #1 - 2026-05-19 11:26:00
+2026-05-19 11:26:00,773 - sync_service - INFO - ============================================================
+2026-05-19 11:26:00,773 - sync_service - INFO - 
+--- Syncing STUDENT ---
+2026-05-19 11:26:01,340 - sync_service - INFO - 
+--- Syncing EXAM ---
+2026-05-19 11:26:02,215 - sync_service - INFO - 
+--- Syncing QUESTION ---
+2026-05-19 11:26:02,233 - sync_service - INFO - 
+--- Syncing ATTEMPT ---
+2026-05-19 11:26:02,249 - sync_service - INFO - 
+============================================================
+2026-05-19 11:26:02,249 - sync_service - INFO - SYNC SUMMARY
+2026-05-19 11:26:02,249 - sync_service - INFO - ============================================================
+2026-05-19 11:26:02,249 - sync_service - INFO -   students: 20/20 synced
+2026-05-19 11:26:02,249 - sync_service - INFO -   exams: 12/12 synced
+2026-05-19 11:26:02,249 - sync_service - INFO -   questions: 0/20 synced
+2026-05-19 11:26:02,249 - sync_service - INFO -   attempts: 0/20 synced
+2026-05-19 11:26:02,249 - sync_service - INFO - ============================================================
+2026-05-19 11:26:02,249 - sync_service - INFO - Sync completed. Exiting.
+2026-05-19 11:28:41,957 - sync_service - INFO - Running single sync pass...
+2026-05-19 11:28:41,957 - sync_service - INFO - ============================================================
+2026-05-19 11:28:41,957 - sync_service - INFO - SYNC CYCLE #1 - 2026-05-19 11:28:41
+2026-05-19 11:28:41,957 - sync_service - INFO - ============================================================
+2026-05-19 11:28:41,957 - sync_service - INFO - 
+--- Syncing STUDENT ---
+2026-05-19 11:28:42,618 - sync_service - INFO - 
+--- Syncing EXAM ---
+2026-05-19 11:28:43,469 - sync_service - INFO - 
+--- Syncing QUESTION ---
+2026-05-19 11:28:43,486 - sync_service - INFO - 
+============================================================
+2026-05-19 11:28:43,486 - sync_service - INFO - SYNC SUMMARY
+2026-05-19 11:28:43,486 - sync_service - INFO - ============================================================
+2026-05-19 11:28:43,487 - sync_service - INFO -   students: 20/20 synced
+2026-05-19 11:28:43,487 - sync_service - INFO -   exams: 12/12 synced
+2026-05-19 11:28:43,487 - sync_service - INFO -   questions: 0/20 synced
+2026-05-19 11:28:43,487 - sync_service - INFO - ============================================================
+2026-05-19 11:28:43,487 - sync_service - INFO - Sync completed. Exiting.
+2026-05-19 11:30:55,368 - sync_service - INFO - Running single sync pass...
+2026-05-19 11:30:55,369 - sync_service - INFO - ============================================================
+2026-05-19 11:30:55,369 - sync_service - INFO - SYNC CYCLE #1 - 2026-05-19 11:30:55
+2026-05-19 11:30:55,369 - sync_service - INFO - ============================================================
+2026-05-19 11:30:55,369 - sync_service - INFO - 
+--- Syncing STUDENT ---
+2026-05-19 11:30:55,958 - sync_service - INFO - 
+--- Syncing EXAM ---
+2026-05-19 11:30:56,773 - sync_service - INFO - 
+--- Syncing QUESTION ---
+2026-05-19 11:30:56,797 - sync_service - INFO - 
+============================================================
+2026-05-19 11:30:56,797 - sync_service - INFO - SYNC SUMMARY
+2026-05-19 11:30:56,797 - sync_service - INFO - ============================================================
+2026-05-19 11:30:56,798 - sync_service - INFO -   students: 20/20 synced
+2026-05-19 11:30:56,798 - sync_service - INFO -   exams: 12/12 synced
+2026-05-19 11:30:56,798 - sync_service - INFO -   questions: 0/20 synced
+2026-05-19 11:30:56,798 - sync_service - INFO - ============================================================
+2026-05-19 11:30:56,798 - sync_service - INFO - Sync completed. Exiting.
+2026-05-19 11:31:13,597 - sync_service - INFO - Running single sync pass...
+2026-05-19 11:31:13,597 - sync_service - INFO - ============================================================
+2026-05-19 11:31:13,597 - sync_service - INFO - SYNC CYCLE #1 - 2026-05-19 11:31:13
+2026-05-19 11:31:13,598 - sync_service - INFO - ============================================================
+2026-05-19 11:31:13,598 - sync_service - INFO - 
+--- Syncing STUDENT ---
+2026-05-19 11:31:14,161 - sync_service - INFO - 
+--- Syncing EXAM ---
+2026-05-19 11:31:14,926 - sync_service - INFO - 
+--- Syncing QUESTION ---
+2026-05-19 11:31:14,942 - sync_service - INFO - 
+============================================================
+2026-05-19 11:31:14,942 - sync_service - INFO - SYNC SUMMARY
+2026-05-19 11:31:14,942 - sync_service - INFO - ============================================================
+2026-05-19 11:31:14,942 - sync_service - INFO -   students: 20/20 synced
+2026-05-19 11:31:14,942 - sync_service - INFO -   exams: 12/12 synced
+2026-05-19 11:31:14,943 - sync_service - INFO -   questions: 0/20 synced
+2026-05-19 11:31:14,943 - sync_service - INFO - ============================================================
+2026-05-19 11:31:14,943 - sync_service - INFO - Sync completed. Exiting.
+2026-05-19 11:32:02,359 - sync_service - INFO - Running single sync pass...
+2026-05-19 11:32:02,359 - sync_service - INFO - ============================================================
+2026-05-19 11:32:02,360 - sync_service - INFO - SYNC CYCLE #1 - 2026-05-19 11:32:02
+2026-05-19 11:32:02,360 - sync_service - INFO - ============================================================
+2026-05-19 11:32:02,360 - sync_service - INFO - 
+--- Syncing STUDENT ---
+2026-05-19 11:32:02,956 - sync_service - INFO - 
+--- Syncing EXAM ---
+2026-05-19 11:32:03,890 - sync_service - INFO - 
+--- Syncing QUESTION ---
+2026-05-19 11:32:03,914 - sync_service - INFO - 
+============================================================
+2026-05-19 11:32:03,914 - sync_service - INFO - SYNC SUMMARY
+2026-05-19 11:32:03,914 - sync_service - INFO - ============================================================
+2026-05-19 11:32:03,915 - sync_service - INFO -   students: 20/20 synced
+2026-05-19 11:32:03,915 - sync_service - INFO -   exams: 12/12 synced
+2026-05-19 11:32:03,915 - sync_service - INFO -   questions: 0/20 synced
+2026-05-19 11:32:03,915 - sync_service - INFO - ============================================================
+2026-05-19 11:32:03,915 - sync_service - INFO - Sync completed. Exiting.
+2026-05-19 11:32:34,833 - sync_service - INFO - Running single sync pass...
+2026-05-19 11:32:34,834 - sync_service - INFO - ============================================================
+2026-05-19 11:32:34,834 - sync_service - INFO - SYNC CYCLE #1 - 2026-05-19 11:32:34
+2026-05-19 11:32:34,834 - sync_service - INFO - ============================================================
+2026-05-19 11:32:34,834 - sync_service - INFO - 
+--- Syncing STUDENT ---
+2026-05-19 11:32:35,404 - sync_service - INFO - 
+--- Syncing EXAM ---
+2026-05-19 11:32:36,366 - sync_service - INFO - 
+--- Syncing QUESTION ---
+2026-05-19 11:32:38,895 - sync_service - INFO - 
+============================================================
+2026-05-19 11:32:38,895 - sync_service - INFO - SYNC SUMMARY
+2026-05-19 11:32:38,896 - sync_service - INFO - ============================================================
+2026-05-19 11:32:38,896 - sync_service - INFO -   students: 20/20 synced
+2026-05-19 11:32:38,896 - sync_service - INFO -   exams: 12/12 synced
+2026-05-19 11:32:38,896 - sync_service - INFO -   questions: 20/20 synced
+2026-05-19 11:32:38,896 - sync_service - INFO - ============================================================
+2026-05-19 11:32:38,896 - sync_service - INFO - Sync completed. Exiting.
+2026-05-19 11:37:30,466 - sync_service - INFO - Running single sync pass...
+2026-05-19 11:37:30,467 - sync_service - INFO - ============================================================
+2026-05-19 11:37:30,467 - sync_service - INFO - SYNC CYCLE #1 - 2026-05-19 11:37:30
+2026-05-19 11:37:30,467 - sync_service - INFO - ============================================================
+2026-05-19 11:37:30,467 - sync_service - INFO - 
+--- Syncing STUDENT ---
+2026-05-19 11:37:31,115 - sync_service - INFO - 
+--- Syncing EXAM ---
+2026-05-19 11:37:31,948 - sync_service - INFO - 
+--- Syncing QUESTION ---
+2026-05-19 11:37:34,315 - sync_service - INFO - 
+============================================================
+2026-05-19 11:37:34,316 - sync_service - INFO - SYNC SUMMARY
+2026-05-19 11:37:34,316 - sync_service - INFO - ============================================================
+2026-05-19 11:37:34,316 - sync_service - INFO -   students: 20/20 synced
+2026-05-19 11:37:34,316 - sync_service - INFO -   exams: 12/12 synced
+2026-05-19 11:37:34,316 - sync_service - INFO -   questions: 0/20 synced
+2026-05-19 11:37:34,316 - sync_service - INFO - ============================================================
+2026-05-19 11:37:34,316 - sync_service - INFO - Sync completed. Exiting.
+2026-05-19 11:37:52,089 - sync_service - INFO - Running single sync pass...
+2026-05-19 11:37:52,090 - sync_service - INFO - ============================================================
+2026-05-19 11:37:52,090 - sync_service - INFO - SYNC CYCLE #1 - 2026-05-19 11:37:52
+2026-05-19 11:37:52,091 - sync_service - INFO - ============================================================
+2026-05-19 11:37:52,091 - sync_service - INFO - 
+--- Syncing STUDENT ---
+2026-05-19 11:37:52,554 - sync_service - INFO - 
+--- Syncing EXAM ---
+2026-05-19 11:37:53,354 - sync_service - INFO - 
+--- Syncing QUESTION ---
+2026-05-19 11:37:55,464 - sync_service - INFO - 
+============================================================
+2026-05-19 11:37:55,464 - sync_service - INFO - SYNC SUMMARY
+2026-05-19 11:37:55,464 - sync_service - INFO - ============================================================
+2026-05-19 11:37:55,464 - sync_service - INFO -   students: 20/20 synced
+2026-05-19 11:37:55,464 - sync_service - INFO -   exams: 12/12 synced
+2026-05-19 11:37:55,464 - sync_service - INFO -   questions: 0/20 synced
+2026-05-19 11:37:55,464 - sync_service - INFO - ============================================================
+2026-05-19 11:37:55,464 - sync_service - INFO - Sync completed. Exiting.
+2026-05-19 11:39:17,590 - sync_service - INFO - Running single sync pass...
+2026-05-19 11:39:17,590 - sync_service - INFO - ============================================================
+2026-05-19 11:39:17,590 - sync_service - INFO - SYNC CYCLE #1 - 2026-05-19 11:39:17
+2026-05-19 11:39:17,590 - sync_service - INFO - ============================================================
+2026-05-19 11:39:17,591 - sync_service - INFO - 
+--- Syncing STUDENT ---
+2026-05-19 11:39:18,103 - sync_service - INFO - 
+--- Syncing EXAM ---
+2026-05-19 11:39:18,979 - sync_service - INFO - 
+--- Syncing QUESTION ---
+2026-05-19 11:39:21,180 - sync_service - INFO - 
+============================================================
+2026-05-19 11:39:21,181 - sync_service - INFO - SYNC SUMMARY
+2026-05-19 11:39:21,181 - sync_service - INFO - ============================================================
+2026-05-19 11:39:21,181 - sync_service - INFO -   students: 20/20 synced
+2026-05-19 11:39:21,181 - sync_service - INFO -   exams: 12/12 synced
+2026-05-19 11:39:21,181 - sync_service - INFO -   questions: 0/20 synced
+2026-05-19 11:39:21,181 - sync_service - INFO - ============================================================
+2026-05-19 11:39:21,181 - sync_service - INFO - Sync completed. Exiting.
+2026-05-19 11:41:06,327 - sync_service - INFO - Running single sync pass...
+2026-05-19 11:41:06,327 - sync_service - INFO - ============================================================
+2026-05-19 11:41:06,327 - sync_service - INFO - SYNC CYCLE #1 - 2026-05-19 11:41:06
+2026-05-19 11:41:06,328 - sync_service - INFO - ============================================================
+2026-05-19 11:41:06,328 - sync_service - INFO - 
+--- Syncing STUDENT ---
+2026-05-19 11:41:06,891 - sync_service - INFO - 
+--- Syncing EXAM ---
+2026-05-19 11:41:07,699 - sync_service - INFO - 
+--- Syncing QUESTION ---
+2026-05-19 11:41:10,907 - sync_service - INFO - 
+============================================================
+2026-05-19 11:41:10,907 - sync_service - INFO - SYNC SUMMARY
+2026-05-19 11:41:10,907 - sync_service - INFO - ============================================================
+2026-05-19 11:41:10,908 - sync_service - INFO -   students: 20/20 synced
+2026-05-19 11:41:10,908 - sync_service - INFO -   exams: 12/12 synced
+2026-05-19 11:41:10,908 - sync_service - INFO -   questions: 20/20 synced
+2026-05-19 11:41:10,908 - sync_service - INFO - ============================================================
+2026-05-19 11:41:10,908 - sync_service - INFO - Sync completed. Exiting.
+2026-05-19 11:44:26,784 - sync_service - INFO - Running single sync pass...
+2026-05-19 11:44:26,785 - sync_service - INFO - ============================================================
+2026-05-19 11:44:26,785 - sync_service - INFO - SYNC CYCLE #1 - 2026-05-19 11:44:26
+2026-05-19 11:44:26,785 - sync_service - INFO - ============================================================
+2026-05-19 11:44:26,785 - sync_service - INFO - 
+--- Syncing STUDENT ---
+2026-05-19 11:44:28,340 - sync_service - INFO - 
+--- Syncing EXAM ---
+2026-05-19 11:44:29,224 - sync_service - INFO - 
+--- Syncing QUESTION ---
+2026-05-19 11:48:50,206 - sync_service - INFO - 
+============================================================
+2026-05-19 11:48:50,208 - sync_service - INFO - SYNC SUMMARY
+2026-05-19 11:48:50,208 - sync_service - INFO - ============================================================
+2026-05-19 11:48:50,208 - sync_service - INFO -   students: 50/50 synced
+2026-05-19 11:48:50,208 - sync_service - INFO -   exams: 12/12 synced
+2026-05-19 11:48:50,208 - sync_service - INFO -   questions: 1659/1659 synced
+2026-05-19 11:48:50,208 - sync_service - INFO - ============================================================
+2026-05-19 11:48:50,208 - sync_service - INFO - Sync completed. Exiting.
+2026-05-19 11:59:41,613 - sync_service - INFO - Running single sync pass...
+2026-05-19 11:59:41,613 - sync_service - INFO - ============================================================
+2026-05-19 11:59:41,614 - sync_service - INFO - SYNC CYCLE #1 - 2026-05-19 11:59:41
+2026-05-19 11:59:41,614 - sync_service - INFO - ============================================================
+2026-05-19 11:59:41,614 - sync_service - INFO - 
+--- Syncing STUDENT ---
+2026-05-19 11:59:42,983 - sync_service - INFO - 
+--- Syncing EXAM ---
+2026-05-19 11:59:43,923 - sync_service - INFO - 
+--- Syncing QUESTION ---
+2026-05-19 12:04:22,040 - sync_service - INFO - 
+============================================================
+2026-05-19 12:04:22,051 - sync_service - INFO - SYNC SUMMARY
+2026-05-19 12:04:22,051 - sync_service - INFO - ============================================================
+2026-05-19 12:04:22,051 - sync_service - INFO -   students: 50/50 synced
+2026-05-19 12:04:22,052 - sync_service - INFO -   exams: 12/12 synced
+2026-05-19 12:04:22,052 - sync_service - INFO -   questions: 1659/1659 synced
+2026-05-19 12:04:22,052 - sync_service - INFO - ============================================================
+2026-05-19 12:04:22,052 - sync_service - INFO - Sync completed. Exiting.
+2026-05-19 12:12:21,105 - sync_service - INFO - Running single sync pass...
+2026-05-19 12:12:21,106 - sync_service - INFO - ============================================================
+2026-05-19 12:12:21,106 - sync_service - INFO - SYNC CYCLE #1 - 2026-05-19 12:12:21
+2026-05-19 12:12:21,106 - sync_service - INFO - ============================================================
+2026-05-19 12:12:21,106 - sync_service - INFO - 
+--- Syncing STUDENT ---
+2026-05-19 12:12:22,540 - sync_service - INFO - 
+--- Syncing EXAM ---
+2026-05-19 12:12:23,458 - sync_service - INFO - 
+--- Syncing QUESTION ---
+2026-05-19 12:16:55,720 - sync_service - INFO - 
+============================================================
+2026-05-19 12:16:55,724 - sync_service - INFO - SYNC SUMMARY
+2026-05-19 12:16:55,724 - sync_service - INFO - ============================================================
+2026-05-19 12:16:55,724 - sync_service - INFO -   students: 50/50 synced
+2026-05-19 12:16:55,725 - sync_service - INFO -   exams: 12/12 synced
+2026-05-19 12:16:55,725 - sync_service - INFO -   questions: 1659/1659 synced
+2026-05-19 12:16:55,725 - sync_service - INFO - ============================================================
+2026-05-19 12:16:55,725 - sync_service - INFO - Sync completed. Exiting.
+2026-05-19 12:21:56,958 - sync_service - INFO - Running single sync pass...
+2026-05-19 12:21:56,959 - sync_service - INFO - ============================================================
+2026-05-19 12:21:56,959 - sync_service - INFO - SYNC CYCLE #1 - 2026-05-19 12:21:56
+2026-05-19 12:21:56,959 - sync_service - INFO - ============================================================
+2026-05-19 12:21:56,959 - sync_service - INFO - 
+--- Syncing STUDENT ---
+2026-05-19 12:21:58,041 - sync_service - INFO - 
+--- Syncing EXAM ---
+2026-05-19 12:21:58,777 - sync_service - INFO - 
+--- Syncing QUESTION ---
+2026-05-19 12:25:29,967 - sync_service - INFO - 
+============================================================
+2026-05-19 12:25:29,973 - sync_service - INFO - SYNC SUMMARY
+2026-05-19 12:25:29,973 - sync_service - INFO - ============================================================
+2026-05-19 12:25:29,973 - sync_service - INFO -   students: 50/50 synced
+2026-05-19 12:25:29,973 - sync_service - INFO -   exams: 12/12 synced
+2026-05-19 12:25:29,973 - sync_service - INFO -   questions: 1659/1659 synced
+2026-05-19 12:25:29,973 - sync_service - INFO - ============================================================
+2026-05-19 12:25:29,974 - sync_service - INFO - Sync completed. Exiting.
